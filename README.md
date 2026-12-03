@@ -16,7 +16,7 @@ Tools that change how your coding agent works — and show you what it is actual
 
 💸 [**cost-xray**](https://github.com/tigerless-labs/cost-xray) (<!--stars:cost-xray-->5.4k<!--/stars--> stars) - See what Claude Code and Codex actually send to the API — and what each part costs. Usage logs tell you what a turn cost; Cost X-ray tells you why
 
-📚 [**agent-memory**](https://github.com/tigerless-labs/agent-memory) (<!--stars:agent-memory-->4.0k<!--/stars--> stars) - Long-term memory that gives any agent a retrieval engine's ranking over a filesystem it can just read
+📚 [**agent-memory**](https://github.com/tigerless-labs/agent-memory) (<!--stars:agent-memory-->4.1k<!--/stars--> stars) - Long-term memory that gives any agent a retrieval engine's ranking over a filesystem it can just read
 
 ---
 
