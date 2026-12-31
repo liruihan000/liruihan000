@@ -2,7 +2,7 @@
 
 AI engineer at Tigerless. I build agent systems and experiments across the AI development stack. Most of it starts as something I needed for my own sessions, then gets cleaned up and shipped in the open.
 
-Based in New York. Creator of [**Lara**](https://golara.ai/) [**Lara Customer A**](https://lara.tigerless.com/).
+Based in New York. Creator of [**Lara**](https://golara.ai/) and [**Lara Customer Service Agent**](https://lara.tigerless.com/).
 
 💼 [LinkedIn](https://www.linkedin.com/in/ruihan-l-565938255)
 
